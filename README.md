@@ -1,8 +1,7 @@
 # Stock Boutique
 
 Application Flutter de gestion du stock d'une petite boutique.
-TP de Programmation Mobile : L3 Informatique, Université de Kinshasa (2026-2027).
-Titulaire : Prof. Justin Nduhura.
+
 
 ## Groupe
 
