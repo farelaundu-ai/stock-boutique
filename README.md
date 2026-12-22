@@ -6,13 +6,11 @@ Titulaire : Prof. Justin Nduhura.
 
 ## Groupe
 
-| Nom | Postnom | Rôle |
-| --- | --- | --- |
-| *À compléter* | | |
-| *À compléter* | | |
-| *À compléter* | | |
+AWUNDU AGULUA FAREL
+NGONDE KINKELA WILSON
+LANDU SENGA KETSIA
 
-## Sujet
+Sujet
 
 **Sujet 10 : Stock d'une petite boutique.** Produits, entrées et sorties de stock.
 
